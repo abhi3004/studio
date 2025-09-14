@@ -1,3 +1,10 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "A collaborative team working on a whiteboard with colorful sticky notes and diagrams.",
+      "imageUrl": "https://picsum.photos/seed/collab1/1280/720",
+      "imageHint": "team collaboration"
+    }
+  ]
 }
